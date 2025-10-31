@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+main {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    width: 1000px;
+    height: 700px;
+    border-radius: 10px;
+}
+
+#bilboard {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.slides-container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.billboard-slide {
+    min-width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.billboard-slide img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+#billboard-left,
+#billboard-right {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 60px;
+    height: 60px;
+    background: rgba(94, 94, 94, 0.5);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#billboard-left {
+    left: 20px;
+}
+
+#billboard-right {
+    right: 20px;
+}
+
+#billboard-left:hover,
+#billboard-right:hover {
+    transform: scale(1.1);
+    background: rgba(255, 255, 255, 0.8);
+    color: black;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+nav div {
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(132, 132, 132, 0.3);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+nav div:hover {
+    background-color: rgba(83, 83, 83, 0.6);
+    transform: scale(1.05);
+}
+
+.pagination-btn.active {
+    background-color: black;
+    color: white;
+}
